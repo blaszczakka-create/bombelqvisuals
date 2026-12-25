@@ -5,7 +5,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: rm -rf bombelqvisuals && unzip -o bombelqvisuals.zip
+      - run: rm -rf bombelqvisuals && unzip -o bombelq-v2.zip
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -17,7 +17,7 @@ jobs:
         working-directory: bombelqvisuals
       - uses: actions/upload-artifact@v4
         with:
-          name: bombelqvisuals
+          name: bombelq-jar
           path: |
             bombelqvisuals/build/libs/*.jar
             !bombelqvisuals/build/libs/*-sources.jar
